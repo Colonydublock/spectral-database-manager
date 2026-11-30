@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/Ls10XJ0AKuQMduhTj">
+  <a href="https://share.google/Mn0Bj55kfMr3TBPrA">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-00695C?style=for-the-badge&logo=google&labelColor=263238&color=4DB6AC" alt="Open the Guide" />
   </a>
 </div>
@@ -207,7 +207,7 @@ Save a report with figures and scores.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/Ls10XJ0AKuQMduhTj">
+  <a href="https://share.google/Mn0Bj55kfMr3TBPrA">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-00695C?style=for-the-badge&logo=google&labelColor=263238&color=4DB6AC" alt="Start the Guide" />
   </a>
 </div>
@@ -328,7 +328,7 @@ Yes — Postgres for labs.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/Ls10XJ0AKuQMduhTj">
+  <a href="https://share.google/Mn0Bj55kfMr3TBPrA">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-00695C?style=for-the-badge&logo=google&labelColor=263238&color=4DB6AC" alt="Open the Guide" />
   </a>
 </div>
